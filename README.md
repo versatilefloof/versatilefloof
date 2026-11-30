@@ -1,20 +1,15 @@
-huh
 
-do you ever look at yourself and wonder. whats the point anymore 
+Remind me I'm pretty
 
-i miss not caring what others think, what happened 
+Remind me I'm loved
 
-then again im stuck in here with ~19 other minds, perhaps our thoughts are overlapping again
+Remind me that I am way more than enough
 
-it’s alright, its okay, do cry, it will only hurt more if its kept back ,  were in this together . there’s brighter days ahead 
+And take all this pain
 
+Throw it away
 
-this is for anyone. no matter what happens out there, you are loved. 
-
-putting this here for anyone who may need it. dont give up! keep pushing!
-
-
--Amaru. caregiver and mediator of the floofy operating system 
+Remind me that I'm gonna sparkle again/lyrc
 
 
 final aknowledgement of what ever tf is going on 
