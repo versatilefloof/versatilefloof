@@ -1,2 +1,2 @@
 
-removed all links for now
+removed all links for now due to stress and harassment. goodbye. 
